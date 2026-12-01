@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --clay-primary: #C85A32;
+    --clay-dark: #B3391B;
+    --clay-light: #FDF8F5;
+    --slate-dark: #2C221E;
+    --gold-accent: #D4AF37;
+  }
+  body {
+    background-color: #F8F4F0;
+    color: #2C221E;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1e9e3;
+}
+::-webkit-scrollbar-thumb {
+  background: #c88d74;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b35938;
+}
+
+/* Pottery Aesthetics & Cards */
+.pottery-gradient {
+  background: linear-gradient(135deg, #2C221E 0%, #3D2C26 50%, #4D352E 100%);
+}
+
+.pottery-card {
+  background: #FFFFFF;
+  border: 1px solid #EFE6DF;
+  box-shadow: 0 4px 20px -2px rgba(44, 34, 30, 0.05);
+  border-radius: 12px;
+}
+
+.clay-badge {
+  background-color: #FDF2EE;
+  color: #B3391B;
+  border: 1px solid #F6D7CC;
+}
+
+/* Print Styles */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #printable-document, #printable-document * {
+    visibility: visible;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  #printable-document {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin: 0;
+    padding: 20px;
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
+
